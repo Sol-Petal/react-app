@@ -1,0 +1,18 @@
+footer {
+  background-color: rgb(0, 0, 0);
+
+  padding: 20px;
+
+  left: 0;
+  bottom: 0;
+  width: 100%;
+}
+
+footer p {
+  font-size: 20px;
+}
+
+.Logo {
+  width: 300px;
+  height: 200px;
+}

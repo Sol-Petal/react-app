@@ -1,0 +1,7 @@
+/* makes a grid w/flex proportions! */
+
+.candy_grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+}

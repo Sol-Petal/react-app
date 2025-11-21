@@ -1,0 +1,35 @@
+@import url("https://fonts.googleapis.com/css2?family=Audiowide&family=Press+Start+2P&display=swap");
+
+body {
+  background-color: #1d2c35;
+  color: #a5c4d4;
+  text-align: center;
+  font-family: "Audiowide", sans-serif;
+}
+
+h1,
+h3 {
+  font-family: "Press Start 2P", system-ui;
+}
+
+header {
+  margin: 0;
+  padding: 0;
+}
+
+a:link {
+  color: #a5c4d4;
+}
+
+a:visited {
+  color: #edc0bf;
+}
+
+a:hover {
+  color: #92e6ca;
+}
+
+.Intro {
+  padding: 20px;
+  margin: 20px;
+}
